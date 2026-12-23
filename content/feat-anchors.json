@@ -1,0 +1,494 @@
+{
+ "MP4 with sound": [
+  "mp4",
+  "sound",
+  "soundtrack"
+ ],
+ "True quality labels": [
+  "true",
+  "quality",
+  "label",
+  "resolution",
+  "file size",
+  "720p"
+ ],
+ "No login, ever": [
+  "login",
+  "account",
+  "sign-in",
+  "no account"
+ ],
+ "No watermark added": [
+  "watermark",
+  "add",
+  "stamp",
+  "logo",
+  "mark"
+ ],
+ "Vertical MP4, audio included": [
+  "vertical",
+  "mp4",
+  "audio",
+  "includ",
+  "music"
+ ],
+ "Cover image included": [
+  "cover",
+  "image",
+  "includ"
+ ],
+ "Audio extraction": [
+  "audio",
+  "extraction",
+  "soundtrack"
+ ],
+ "Phone-friendly flow": [
+  "phone",
+  "friendly",
+  "flow",
+  "app",
+  "paste",
+  "browser"
+ ],
+ "Largest stored size": [
+  "largest",
+  "stor",
+  "size",
+  "pixel"
+ ],
+ "Carousels handled": [
+  "carousel",
+  "handl",
+  "slide"
+ ],
+ "No cropping surprises": [
+  "cropp",
+  "surpris",
+  "cropping",
+  "real file"
+ ],
+ "No account needed": [
+  "account",
+  "need",
+  "link",
+  "username"
+ ],
+ "Every slide, in order": [
+  "every",
+  "slide",
+  "order"
+ ],
+ "One-click ZIP": [
+  "click",
+  "zip"
+ ],
+ "Mixed media welcome": [
+  "mix",
+  "media",
+  "welcome",
+  "mixed",
+  "photo",
+  "video"
+ ],
+ "Preview before saving": [
+  "preview",
+  "completeness",
+  "before saving",
+  "before you archive"
+ ],
+ "Every post type, one link": [
+  "every",
+  "post",
+  "type",
+  "link",
+  "photo",
+  "video",
+  "carousel"
+ ],
+ "Carousels slide by slide": [
+  "carousel",
+  "slide",
+  "post",
+  "part"
+ ],
+ "Full-size images": [
+  "full",
+  "size",
+  "imag",
+  "dimension"
+ ],
+ "Beat the 24-hour clock": [
+  "beat",
+  "24",
+  "hour",
+  "clock",
+  "24-hour",
+  "fetch early"
+ ],
+ "Photo and video Stories": [
+  "photo",
+  "video",
+  "stori",
+  "stories"
+ ],
+ "Preview first": [
+  "preview",
+  "first",
+  "saving",
+  "save"
+ ],
+ "Username or link": [
+  "username",
+  "link"
+ ],
+ "Pinned Stories, saved": [
+  "pinn",
+  "stori",
+  "sav",
+  "pinned",
+  "collection"
+ ],
+ "Whole collections": [
+  "whole",
+  "collection",
+  "item"
+ ],
+ "ZIP for the set": [
+  "zip",
+  "set"
+ ],
+ "Watch before saving": [
+  "watch",
+  "before",
+  "sav",
+  "save",
+  "saving"
+ ],
+ "Watch without an account": [
+  "watch",
+  "without",
+  "account",
+  "username"
+ ],
+ "Plays like the app": [
+  "play",
+  "app",
+  "playback",
+  "tap",
+  "pause",
+  "frame"
+ ],
+ "Save while watching": [
+  "save",
+  "while",
+  "watch"
+ ],
+ "Highlights included": [
+  "highlight",
+  "includ"
+ ],
+ "Pinned collections, any time": [
+  "pinn",
+  "collection",
+  "time",
+  "pinned",
+  "available"
+ ],
+ "Save while viewing": [
+  "save",
+  "while",
+  "view",
+  "play"
+ ],
+ "One starting point": [
+  "start",
+  "point",
+  "username",
+  "link",
+  "grid"
+ ],
+ "Full-size avatar": [
+  "full",
+  "size",
+  "avatar",
+  "full size",
+  "profile picture"
+ ],
+ "Username-friendly": [
+  "username",
+  "friendly",
+  "link"
+ ],
+ "Grid plus picture": [
+  "grid",
+  "picture"
+ ],
+ "Bigger than the app shows": [
+  "largest",
+  "bigger",
+  "avatar file"
+ ],
+ "Username is enough": [
+  "username",
+  "enough",
+  "link"
+ ],
+ "Real dimensions shown": [
+  "real",
+  "dimension",
+  "shown",
+  "pixel"
+ ],
+ "Soundtrack only": [
+  "soundtrack",
+  "only",
+  "music",
+  "voice"
+ ],
+ "Converted on your device": [
+  "convert",
+  "device",
+  "mp3",
+  "encode",
+  "browser"
+ ],
+ "Full MP4 available too": [
+  "full",
+  "mp4",
+  "available",
+  "video",
+  "sound"
+ ],
+ "Full-size cover": [
+  "full",
+  "size",
+  "cover",
+  "pixel size",
+  "published"
+ ],
+ "Works for Reels and videos": [
+  "work",
+  "reel",
+  "video"
+ ],
+ "Check before saving": [
+  "check",
+  "before",
+  "sav",
+  "preview",
+  "saving",
+  "save"
+ ],
+ "Video included if wanted": [
+  "video",
+  "includ",
+  "want",
+  "still"
+ ],
+ "Highest stored resolution": [
+  "highest",
+  "stor",
+  "resolution",
+  "largest"
+ ],
+ "Labels from the real file": [
+  "hd badge",
+  "never wears",
+  "no relabeling"
+ ],
+ "Old /tv/ links welcome": [
+  "old",
+  "tv",
+  "link",
+  "welcome",
+  "/tv/",
+  "legacy"
+ ],
+ "Full-length MP4 with sound": [
+  "full",
+  "length",
+  "mp4",
+  "sound",
+  "soundtrack",
+  "resolution"
+ ],
+ "Replays as full MP4s": [
+  "replay",
+  "full",
+  "mp4s",
+  "mp4",
+  "audio"
+ ],
+ "Size shown up front": [
+  "size",
+  "shown",
+  "up",
+  "front",
+  "resolution"
+ ],
+ "Ten links, one run": [
+  "ten",
+  "link",
+  "run"
+ ],
+ "One ZIP for everything": [
+  "zip",
+  "everyth"
+ ],
+ "Per-link status": [
+  "per",
+  "link",
+  "statu",
+  "fail",
+  "result",
+  "batch"
+ ],
+ "Clear per-link results": [
+  "clear",
+  "per",
+  "link",
+  "result",
+  "batch"
+ ],
+ "Full caption text": [
+  "full",
+  "caption",
+  "text"
+ ],
+ "Hashtags separated": [
+  "hashtag",
+  "separat"
+ ],
+ "Mentions listed": [
+  "mention",
+  "list"
+ ],
+ "One-tap copy": [
+  "tap",
+  "copy",
+  "cop"
+ ],
+ "Character & word counts": [
+  "character",
+  "word",
+  "count"
+ ],
+ "Media one tap away": [
+  "media",
+  "tap",
+  "away",
+  "file"
+ ],
+ "No account, no login": [
+  "account",
+  "login",
+  "sign-in"
+ ],
+ "Username-first entry": [
+  "username",
+  "first",
+  "entry"
+ ],
+ "Highlights, signed out too": [
+  "highlight",
+  "sign",
+  "out",
+  "signed-out"
+ ],
+ "Standard MP4, sound included": [
+  "standard",
+  "mp4",
+  "sound",
+  "includ"
+ ],
+ "No conversion loss": [
+  "conversion",
+  "loss",
+  "re-encode",
+  "unchanged",
+  "soften"
+ ],
+ "True size before saving": [
+  "true",
+  "size",
+  "before",
+  "sav",
+  "resolution",
+  "label"
+ ],
+ "Grid browsing": [
+  "grid",
+  "brows",
+  "post"
+ ],
+ "Full-size profile picture": [
+  "full",
+  "size",
+  "profile",
+  "picture",
+  "full size",
+  "largest",
+  "dimension"
+ ],
+ "No visitor trail": [
+  "visitor",
+  "trail",
+  "trace",
+  "session"
+ ],
+ "Public posts open in the viewer": [
+  "public",
+  "post",
+  "open",
+  "viewer"
+ ],
+ "Downloads included": [
+  "download",
+  "includ",
+  "save"
+ ],
+ "No password, ever": [
+  "password"
+ ],
+ "Never asks for a password": [
+  "never",
+  "asks",
+  "password",
+  "login"
+ ],
+ "Files never stored": [
+  "fil",
+  "never",
+  "stor",
+  "stored",
+  "kept",
+  "server",
+  "device"
+ ],
+ "Upload quality decides": [
+  "ceiling",
+  "720p",
+  "labeled",
+  "quality"
+ ],
+ "Active streams": [
+  "stream",
+  "replay",
+  "running"
+ ],
+ "Private accounts stay private": [
+  "private",
+  "follow",
+  "instagram"
+ ],
+ "Buttons that work": [
+  "button",
+  "fetch fails",
+  "result area"
+ ],
+ "Silent clips": [
+  "silent",
+  "audio track",
+  "mp4"
+ ]
+}

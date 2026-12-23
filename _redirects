@@ -1,0 +1,5 @@
+# No path rules here — canonical redirects are Worker-owned (v19):
+# worker.js answers www -> apex, no-trailing-slash, *.html, and
+# /index.html with single-hop 301s before static assets run, so no
+# dashboard redirect rule is needed for www either. Pages _redirects
+# rules would only duplicate (and could chain against) the Worker.

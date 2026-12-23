@@ -1,0 +1,28 @@
+{
+  "name": "DL Genie — Instagram Downloader",
+  "short_name": "DL Genie",
+  "description": "Free Instagram downloader for videos, Reels, photos, Stories and audio. No login, true quality labels.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "theme_color": "#070B1A",
+  "background_color": "#070B1A",
+  "icons": [
+    {
+      "src": "/assets/icon-192-v31.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512-v31.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-maskable-512-v31.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

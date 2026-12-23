@@ -1,0 +1,831 @@
+{
+ "tools": {
+  "instagram-video-downloader": {
+   "toolType": "video",
+   "icon": "M8 5v14l11-7z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M8 5v14l11-7z",
+    "M7 2v11h3v9l7-12h-4l4-8z",
+    "M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "related": [
+    "instagram-reels-downloader",
+    "instagram-to-mp4",
+    "instagram-private-posts",
+    "instagram-audio-downloader",
+    "instagram-caption-extractor",
+    "instagram-thumbnail-downloader",
+    "instagram-live-video-downloader"
+   ],
+   "relatedGuides": [
+    "instagram-video-quality-explained",
+    "how-to-download-instagram-videos-without-watermark",
+    "instagram-downloader-not-working-fixes"
+   ]
+  },
+  "instagram-reels-downloader": {
+   "toolType": "reels",
+   "icon": "M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4z",
+    "M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z",
+    "M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z",
+    "M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"
+   ],
+   "related": [
+    "instagram-video-downloader",
+    "instagram-to-mp4",
+    "instagram-audio-downloader",
+    "instagram-caption-extractor",
+    "instagram-batch-downloader",
+    "instagram-thumbnail-downloader"
+   ],
+   "relatedGuides": [
+    "how-to-download-instagram-reels-on-iphone",
+    "how-to-save-instagram-reels-as-mp3",
+    "instagram-video-quality-explained"
+   ]
+  },
+  "instagram-photo-downloader": {
+   "toolType": "photo",
+   "icon": "M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z",
+    "M11.99 18.54l-7.37-5.73L3 14.07l9 7 9-7-1.63-1.27-7.38 5.74zM12 16l7.36-5.73L21 9l-9-7-9 7 1.63 1.27L12 16z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z",
+    "M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"
+   ],
+   "related": [
+    "instagram-carousel-downloader",
+    "instagram-dp-downloader",
+    "instagram-profile-downloader",
+    "instagram-post-downloader",
+    "instagram-caption-extractor"
+   ],
+   "relatedGuides": [
+    "how-to-save-instagram-photos-full-size",
+    "how-to-download-instagram-carousel-posts",
+    "instagram-downloader-not-working-fixes"
+   ]
+  },
+  "instagram-carousel-downloader": {
+   "toolType": "carousel",
+   "icon": "M11.99 18.54l-7.37-5.73L3 14.07l9 7 9-7-1.63-1.27-7.38 5.74zM12 16l7.36-5.73L21 9l-9-7-9 7 1.63 1.27L12 16z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M11.99 18.54l-7.37-5.73L3 14.07l9 7 9-7-1.63-1.27-7.38 5.74zM12 16l7.36-5.73L21 9l-9-7-9 7 1.63 1.27L12 16z",
+    "M19 2H5a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm-7 0v2h2V2h-2zm0 4v2h2V6h-2zm0 4v2h2v-2h-2zm2 8h-4v-4h4v4z",
+    "M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4z",
+    "M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"
+   ],
+   "related": [
+    "instagram-photo-downloader",
+    "instagram-video-downloader",
+    "instagram-batch-downloader",
+    "instagram-post-downloader",
+    "instagram-caption-extractor"
+   ],
+   "relatedGuides": [
+    "how-to-download-instagram-carousel-posts",
+    "how-to-save-instagram-photos-full-size",
+    "instagram-downloader-not-working-fixes"
+   ]
+  },
+  "instagram-post-downloader": {
+   "toolType": "video",
+   "icon": "M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-9 14H7v-2h3v2zm0-4H7v-2h3v2zm0-4H7V7h3v2zm7 8h-3v-2h3v2zm0-4h-3v-2h3v2zm0-4h-3V7h3v2z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-9 14H7v-2h3v2zm0-4H7v-2h3v2zm0-4H7V7h3v2zm7 8h-3v-2h3v2zm0-4h-3v-2h3v2zm0-4h-3V7h3v2z",
+    "M11.99 18.54l-7.37-5.73L3 14.07l9 7 9-7-1.63-1.27-7.38 5.74zM12 16l7.36-5.73L21 9l-9-7-9 7 1.63 1.27L12 16z",
+    "M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z",
+    "M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"
+   ],
+   "related": [
+    "instagram-photo-downloader",
+    "instagram-carousel-downloader",
+    "instagram-profile-viewer",
+    "instagram-video-downloader",
+    "instagram-batch-downloader",
+    "instagram-caption-extractor"
+   ],
+   "relatedGuides": [
+    "how-to-save-instagram-photos-full-size",
+    "how-to-download-instagram-carousel-posts",
+    "instagram-video-quality-explained"
+   ]
+  },
+  "instagram-story-downloader": {
+   "toolType": "story",
+   "icon": "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 4a6 6 0 1 1 0 12 6 6 0 0 1 0-12z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z",
+    "M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4z",
+    "M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z",
+    "M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"
+   ],
+   "related": [
+    "instagram-story-viewer",
+    "instagram-highlight-downloader",
+    "anonymous-instagram-story-viewer",
+    "instagram-live-video-downloader",
+    "instagram-photo-downloader"
+   ],
+   "relatedGuides": [
+    "how-to-view-instagram-stories-without-account",
+    "instagram-downloader-not-working-fixes",
+    "how-to-save-instagram-photos-full-size"
+   ]
+  },
+  "instagram-highlight-downloader": {
+   "toolType": "highlight",
+   "icon": "M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z",
+    "M11.99 18.54l-7.37-5.73L3 14.07l9 7 9-7-1.63-1.27-7.38 5.74zM12 16l7.36-5.73L21 9l-9-7-9 7 1.63 1.27L12 16z",
+    "M19 2H5a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm-7 0v2h2V2h-2zm0 4v2h2V6h-2zm0 4v2h2v-2h-2zm2 8h-4v-4h4v4z",
+    "M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"
+   ],
+   "related": [
+    "instagram-story-downloader",
+    "instagram-story-viewer",
+    "instagram-photo-downloader",
+    "instagram-highlights-viewer"
+   ],
+   "relatedGuides": [
+    "how-to-view-instagram-stories-without-account",
+    "instagram-downloader-not-working-fixes",
+    "how-to-save-instagram-photos-full-size"
+   ]
+  },
+  "instagram-story-viewer": {
+   "toolType": "viewer",
+   "icon": "M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z",
+    "M11.99 18.54l-7.37-5.73L3 14.07l9 7 9-7-1.63-1.27-7.38 5.74zM12 16l7.36-5.73L21 9l-9-7-9 7 1.63 1.27L12 16z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"
+   ],
+   "related": [
+    "anonymous-instagram-story-viewer",
+    "instagram-story-downloader",
+    "instagram-private-posts",
+    "instagram-highlight-downloader",
+    "instagram-photo-downloader",
+    "instagram-highlights-viewer"
+   ],
+   "relatedGuides": [
+    "how-to-view-instagram-stories-without-account",
+    "instagram-downloader-not-working-fixes",
+    "how-to-save-instagram-photos-full-size"
+   ]
+  },
+  "instagram-highlights-viewer": {
+   "toolType": "viewer",
+   "icon": "M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z",
+    "M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z",
+    "M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"
+   ],
+   "related": [
+    "instagram-highlight-downloader",
+    "anonymous-instagram-story-viewer",
+    "instagram-story-viewer",
+    "instagram-story-downloader",
+    "instagram-profile-downloader"
+   ],
+   "relatedGuides": [
+    "how-to-view-instagram-stories-without-account",
+    "instagram-downloader-not-working-fixes",
+    "how-to-save-instagram-photos-full-size"
+   ]
+  },
+  "instagram-profile-downloader": {
+   "toolType": "profile",
+   "icon": "M3 3h8v8H3V3zm10 0h8v8h-8V3zM3 13h8v8H3v-8zm10 0h8v8h-8v-8z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M3 3h8v8H3V3zm10 0h8v8h-8V3zM3 13h8v8H3v-8zm10 0h8v8h-8v-8z",
+    "M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z",
+    "M7 2v11h3v9l7-12h-4l4-8z",
+    "M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"
+   ],
+   "related": [
+    "instagram-profile-viewer",
+    "instagram-dp-downloader",
+    "instagram-photo-downloader",
+    "instagram-reels-downloader",
+    "instagram-story-viewer",
+    "instagram-caption-extractor"
+   ],
+   "relatedGuides": [
+    "how-to-save-instagram-photos-full-size",
+    "how-to-view-instagram-stories-without-account",
+    "instagram-downloader-not-working-fixes"
+   ]
+  },
+  "instagram-dp-downloader": {
+   "toolType": "dp",
+   "icon": "M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z",
+    "M7 2v11h3v9l7-12h-4l4-8z",
+    "M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z",
+    "M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"
+   ],
+   "related": [
+    "instagram-profile-downloader",
+    "instagram-profile-viewer",
+    "instagram-photo-downloader",
+    "instagram-story-viewer",
+    "instagram-video-downloader"
+   ],
+   "relatedGuides": [
+    "how-to-save-instagram-photos-full-size",
+    "how-to-view-instagram-stories-without-account",
+    "instagram-downloader-not-working-fixes"
+   ]
+  },
+  "instagram-audio-downloader": {
+   "toolType": "audio",
+   "icon": "M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z",
+    "M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z",
+    "M7 2v11h3v9l7-12h-4l4-8z"
+   ],
+   "related": [
+    "instagram-reels-downloader",
+    "instagram-video-downloader",
+    "instagram-thumbnail-downloader",
+    "instagram-batch-downloader"
+   ],
+   "relatedGuides": [
+    "how-to-save-instagram-reels-as-mp3",
+    "how-to-download-instagram-reels-on-iphone",
+    "instagram-video-quality-explained"
+   ]
+  },
+  "instagram-thumbnail-downloader": {
+   "toolType": "thumbnail",
+   "icon": "M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z",
+    "M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4z",
+    "M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"
+   ],
+   "related": [
+    "instagram-reels-downloader",
+    "instagram-video-downloader",
+    "instagram-photo-downloader",
+    "instagram-live-video-downloader",
+    "instagram-audio-downloader"
+   ],
+   "relatedGuides": [
+    "instagram-video-quality-explained",
+    "how-to-save-instagram-photos-full-size",
+    "how-to-download-instagram-reels-on-iphone"
+   ]
+  },
+  "instagram-hd-video-downloader": {
+   "toolType": "video",
+   "icon": "M21 3H3a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h5v2h8v-2h5a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-11 12V9l5 3-5 3z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M21 3H3a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h5v2h8v-2h5a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-11 12V9l5 3-5 3z",
+    "M7 2v11h3v9l7-12h-4l4-8z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z",
+    "M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"
+   ],
+   "related": [
+    "instagram-video-downloader",
+    "instagram-reels-downloader",
+    "instagram-to-mp4",
+    "instagram-igtv-downloader",
+    "instagram-thumbnail-downloader"
+   ],
+   "relatedGuides": [
+    "instagram-video-quality-explained",
+    "how-to-download-instagram-videos-without-watermark",
+    "instagram-downloader-not-working-fixes"
+   ]
+  },
+  "instagram-igtv-downloader": {
+   "toolType": "video",
+   "icon": "M21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h5v2h8v-2h5c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 14H3V5h18v12z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h5v2h8v-2h5c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 14H3V5h18v12z",
+    "M8 5v14l11-7z",
+    "M7 2v11h3v9l7-12h-4l4-8z",
+    "M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"
+   ],
+   "related": [
+    "instagram-video-downloader",
+    "instagram-hd-video-downloader",
+    "instagram-thumbnail-downloader",
+    "instagram-live-video-downloader"
+   ],
+   "relatedGuides": [
+    "instagram-video-quality-explained",
+    "how-to-download-instagram-videos-without-watermark",
+    "instagram-downloader-not-working-fixes"
+   ]
+  },
+  "instagram-live-video-downloader": {
+   "toolType": "video",
+   "icon": "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm8.9-4.5a1 1 0 0 0-1.4 0 12.5 12.5 0 0 1 0 17 1 1 0 0 0 1.4 1.4 14.5 14.5 0 0 0 0-19.8 1 1 0 0 0 0 1.4zM3.1 3.5a1 1 0 0 0 0 1.4 12.5 12.5 0 0 0 0 17 1 1 0 0 0 1.4-1.4 12.5 12.5 0 0 1 0-17 1 1 0 0 0-1.4 0z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm8.9-4.5a1 1 0 0 0-1.4 0 12.5 12.5 0 0 1 0 17 1 1 0 0 0 1.4 1.4 14.5 14.5 0 0 0 0-19.8 1 1 0 0 0 0 1.4zM3.1 3.5a1 1 0 0 0 0 1.4 12.5 12.5 0 0 0 0 17 1 1 0 0 0 1.4-1.4 12.5 12.5 0 0 1 0-17 1 1 0 0 0-1.4 0z",
+    "M8 5v14l11-7z",
+    "M7 2v11h3v9l7-12h-4l4-8z",
+    "M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"
+   ],
+   "related": [
+    "instagram-video-downloader",
+    "instagram-igtv-downloader",
+    "instagram-reels-downloader",
+    "instagram-batch-downloader"
+   ],
+   "relatedGuides": [
+    "how-to-view-instagram-stories-without-account",
+    "instagram-video-quality-explained",
+    "instagram-downloader-not-working-fixes"
+   ]
+  },
+  "instagram-batch-downloader": {
+   "toolType": "",
+   "icon": "M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12zM10 9l5 3-5 3V9z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12zM10 9l5 3-5 3V9z",
+    "M19 2H5a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm-7 0v2h2V2h-2zm0 4v2h2V6h-2zm0 4v2h2v-2h-2zm2 8h-4v-4h4v4z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z",
+    "M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"
+   ],
+   "related": [
+    "instagram-reels-downloader",
+    "instagram-carousel-downloader",
+    "instagram-video-downloader",
+    "instagram-photo-downloader"
+   ],
+   "relatedGuides": [
+    "how-to-download-instagram-carousel-posts",
+    "how-to-save-instagram-photos-full-size",
+    "instagram-downloader-not-working-fixes"
+   ]
+  },
+  "instagram-caption-extractor": {
+   "toolType": "caption",
+   "icon": "M4 5h16v2H4zm0 5h16v2H4zm0 5h10v2H4z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M4 5h16v2H4zm0 5h16v2H4zm0 5h10v2H4z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M4 5h16v2H4zm0 5h16v2H4zm0 5h10v2H4z",
+    "M21.41 11.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .55.22 1.05.59 1.41l9 9c.36.36.86.58 1.41.58.55 0 1.05-.22 1.41-.59l7-7c.36-.36.58-.86.58-1.41 0-.55-.23-1.06-.59-1.41zM5.5 7C4.67 7 4 6.33 4 5.5S4.67 4 5.5 4 7 4.67 7 5.5 6.33 7 5.5 7z",
+    "M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10c.83 0 1.5-.67 1.5-1.5v-1.7c0-.83-.67-1.5-1.5-1.5-.2 0-.38.04-.55.11C10.1 17.6 9.07 18 8 18c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6c0 1.42-.5 2.72-1.32 3.74-.2.24-.29.55-.29.85V20c0 .55.45 1 1 1 .22 0 .43-.07.6-.2C15.6 19.6 16 18.31 16 17c0-3.31-2.69-6-6-6-1.66 0-3 1.34-3 3s1.34 3 3 3c.65 0 1.24-.21 1.72-.56.14-.1.3-.16.47-.16.28 0 .5.22.5.5v.22c0 .28-.22.5-.5.5-.14 0-.27-.06-.37-.15C11.35 16.6 10.7 17 10 17c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4c0 .8-.24 1.55-.64 2.18C13.6 15.5 13.8 15.75 14 16c.17.21.47.26.71.12C15.47 15.7 16 14.92 16 14c0-2.21-1.79-4-4-4z",
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"
+   ],
+   "related": [
+    "instagram-post-downloader",
+    "instagram-reels-downloader",
+    "instagram-photo-downloader",
+    "instagram-carousel-downloader"
+   ],
+   "relatedGuides": [
+    "how-to-download-instagram-carousel-posts",
+    "how-to-save-instagram-photos-full-size",
+    "instagram-video-quality-explained"
+   ]
+  },
+  "anonymous-instagram-story-viewer": {
+   "toolType": "viewer",
+   "icon": "M12 7c2.76 0 5 2.24 5 5 0 .65-.13 1.26-.36 1.83l2.92 2.92c1.51-1.26 2.7-2.89 3.43-4.75-1.73-4.39-6-7.5-11-7.5-1.4 0-2.74.25-3.98.7l2.16 2.16C10.09 7.3 11.02 7 12 7zM2 4.27l2.28 2.28.46.46C3.08 8.3 1.78 10.02 1 12c1.73 4.39 6 7.5 11 7.5 1.55 0 3.03-.3 4.38-.84l.42.42L19.73 22 21 20.73 3.27 3 2 4.27zM7.53 9.8l1.55 1.55c-.05.21-.08.43-.08.65 0 1.66 1.34 3 3 3 .22 0 .44-.03.65-.08l1.55 1.55c-.67.33-1.41.53-2.2.53-2.76 0-5-2.24-5-5 0-.79.2-1.53.53-2.2zm4.31-.78l3.15 3.15.02-.16c0-1.66-1.34-3-3-3l-.17.01z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z",
+    "M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z",
+    "M8 5v14l11-7z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "related": [
+    "instagram-story-viewer",
+    "instagram-highlights-viewer",
+    "instagram-story-downloader",
+    "instagram-profile-viewer",
+    "instagram-highlight-downloader"
+   ],
+   "relatedGuides": [
+    "how-to-view-instagram-stories-without-account",
+    "instagram-downloader-not-working-fixes",
+    "how-to-save-instagram-photos-full-size"
+   ]
+  },
+  "instagram-to-mp4": {
+   "toolType": "video",
+   "icon": "M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z",
+    "M7 2v11h3v9l7-12h-4l4-8z",
+    "M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"
+   ],
+   "related": [
+    "instagram-video-downloader",
+    "instagram-reels-downloader",
+    "instagram-audio-downloader",
+    "instagram-hd-video-downloader",
+    "instagram-thumbnail-downloader"
+   ],
+   "relatedGuides": [
+    "instagram-video-quality-explained",
+    "how-to-download-instagram-videos-without-watermark",
+    "how-to-save-instagram-reels-as-mp3"
+   ]
+  },
+  "instagram-profile-viewer": {
+   "toolType": "profile",
+   "icon": "M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+   ],
+   "featIcons": [
+    "M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z",
+    "M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z",
+    "M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z",
+    "M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"
+   ],
+   "related": [
+    "instagram-profile-downloader",
+    "instagram-dp-downloader",
+    "instagram-private-posts",
+    "anonymous-instagram-story-viewer",
+    "instagram-story-viewer",
+    "instagram-post-downloader"
+   ],
+   "relatedGuides": [
+    "how-to-view-instagram-stories-without-account",
+    "how-to-save-instagram-photos-full-size",
+    "instagram-downloader-not-working-fixes"
+   ]
+  },
+  "instagram-private-posts": {
+   "toolType": "viewer",
+   "icon": "M18 8h-1V6a5 5 0 0 0-10 0v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2zm-6 9a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm3.1-9H8.9V6a3.1 3.1 0 0 1 6.2 0v2z",
+   "stepIcons": [
+    "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+    "M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"
+   ],
+   "featIcons": [
+    "M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z",
+    "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+    "M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z",
+    "M18 8h-1V6a5 5 0 0 0-10 0v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2zm-6 9a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm3.1-9H8.9V6a3.1 3.1 0 0 1 6.2 0v2z"
+   ],
+   "related": [
+    "instagram-profile-viewer",
+    "instagram-story-viewer",
+    "anonymous-instagram-story-viewer",
+    "instagram-post-downloader",
+    "instagram-profile-downloader"
+   ],
+   "relatedGuides": [
+    "how-to-view-instagram-stories-without-account",
+    "instagram-downloader-not-working-fixes",
+    "how-to-save-instagram-photos-full-size"
+   ]
+  }
+ },
+ "guideRelated": {
+  "how-to-download-instagram-reels-on-iphone": [
+   "how-to-save-instagram-reels-as-mp3",
+   "instagram-video-quality-explained",
+   "instagram-downloader-not-working-fixes"
+  ],
+  "how-to-save-instagram-photos-full-size": [
+   "how-to-download-instagram-carousel-posts",
+   "instagram-video-quality-explained",
+   "instagram-downloader-not-working-fixes"
+  ],
+  "how-to-view-instagram-stories-without-account": [
+   "how-to-save-instagram-photos-full-size",
+   "instagram-downloader-not-working-fixes",
+   "how-to-download-instagram-reels-on-iphone"
+  ],
+  "instagram-video-quality-explained": [
+   "how-to-download-instagram-videos-without-watermark",
+   "how-to-save-instagram-photos-full-size",
+   "instagram-downloader-not-working-fixes"
+  ],
+  "how-to-download-instagram-carousel-posts": [
+   "how-to-save-instagram-photos-full-size",
+   "instagram-video-quality-explained",
+   "instagram-downloader-not-working-fixes"
+  ],
+  "how-to-save-instagram-reels-as-mp3": [
+   "how-to-download-instagram-reels-on-iphone",
+   "instagram-video-quality-explained",
+   "instagram-downloader-not-working-fixes"
+  ],
+  "how-to-download-instagram-videos-without-watermark": [
+   "instagram-video-quality-explained",
+   "how-to-download-instagram-reels-on-iphone",
+   "instagram-downloader-not-working-fixes"
+  ],
+  "instagram-downloader-not-working-fixes": [
+   "instagram-video-quality-explained",
+   "how-to-download-instagram-reels-on-iphone",
+   "how-to-save-instagram-photos-full-size"
+  ]
+ },
+ "guideTools": {
+  "how-to-download-instagram-carousel-posts": [
+   "instagram-carousel-downloader",
+   "instagram-photo-downloader",
+   "instagram-batch-downloader",
+   "instagram-video-downloader"
+  ],
+  "how-to-download-instagram-reels-on-iphone": [
+   "instagram-reels-downloader",
+   "instagram-audio-downloader",
+   "instagram-batch-downloader",
+   "instagram-video-downloader"
+  ],
+  "how-to-download-instagram-videos-without-watermark": [
+   "instagram-reels-downloader",
+   "instagram-video-downloader",
+   "instagram-to-mp4",
+   "instagram-thumbnail-downloader",
+   "instagram-batch-downloader"
+  ],
+  "how-to-save-instagram-photos-full-size": [
+   "instagram-photo-downloader",
+   "instagram-carousel-downloader",
+   "instagram-dp-downloader",
+   "instagram-batch-downloader"
+  ],
+  "how-to-save-instagram-reels-as-mp3": [
+   "instagram-audio-downloader",
+   "instagram-reels-downloader",
+   "instagram-video-downloader",
+   "instagram-batch-downloader"
+  ],
+  "how-to-view-instagram-stories-without-account": [
+   "anonymous-instagram-story-viewer",
+   "instagram-story-viewer",
+   "instagram-story-downloader",
+   "instagram-profile-viewer",
+   "instagram-highlight-downloader",
+   "instagram-highlights-viewer",
+   "instagram-profile-downloader"
+  ],
+  "instagram-downloader-not-working-fixes": [
+   "instagram-video-downloader",
+   "instagram-reels-downloader",
+   "instagram-story-downloader",
+   "instagram-batch-downloader"
+  ],
+  "instagram-video-quality-explained": [
+   "instagram-reels-downloader",
+   "instagram-video-downloader",
+   "instagram-to-mp4",
+   "instagram-thumbnail-downloader",
+   "instagram-hd-video-downloader",
+   "instagram-audio-downloader"
+  ]
+ },
+ "footerTools": [
+  "instagram-video-downloader",
+  "instagram-reels-downloader",
+  "instagram-photo-downloader",
+  "instagram-story-downloader",
+  "instagram-audio-downloader"
+ ],
+ "footerGuides": [
+  "how-to-download-instagram-reels-on-iphone",
+  "how-to-download-instagram-carousel-posts",
+  "instagram-video-quality-explained"
+ ],
+ "navGroups": [
+  {
+   "key": "videoTools",
+   "tools": [
+    "instagram-video-downloader",
+    "instagram-reels-downloader",
+    "instagram-hd-video-downloader",
+    "instagram-igtv-downloader",
+    "instagram-thumbnail-downloader",
+    "instagram-to-mp4"
+   ]
+  },
+  {
+   "key": "photoTools",
+   "tools": [
+    "instagram-photo-downloader",
+    "instagram-carousel-downloader",
+    "instagram-post-downloader",
+    "instagram-dp-downloader",
+    "instagram-caption-extractor",
+    "instagram-profile-viewer"
+   ]
+  },
+  {
+   "key": "storyTools",
+   "tools": [
+    "instagram-story-downloader",
+    "instagram-highlight-downloader",
+    "instagram-story-viewer",
+    "instagram-highlights-viewer",
+    "instagram-live-video-downloader",
+    "anonymous-instagram-story-viewer"
+   ]
+  },
+  {
+   "key": "more",
+   "tools": [
+    "instagram-audio-downloader",
+    "instagram-batch-downloader",
+    "instagram-profile-downloader",
+    "instagram-private-posts"
+   ]
+  }
+ ],
+ "homeStepIcons": [
+  "M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z",
+  "M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z",
+  "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"
+ ],
+ "homeFeatIcons": [
+  "M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z",
+  "M7 2v11h3v9l7-12h-4l4-8z",
+  "M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z",
+  "M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+ ],
+ "guideDates": {
+  "how-to-download-instagram-carousel-posts": "2026-12-17",
+  "how-to-download-instagram-reels-on-iphone": "2026-12-20",
+  "how-to-download-instagram-videos-without-watermark": "2026-12-17",
+  "how-to-save-instagram-photos-full-size": "2026-12-20",
+  "how-to-save-instagram-reels-as-mp3": "2026-12-17",
+  "how-to-view-instagram-stories-without-account": "2026-12-20",
+  "instagram-downloader-not-working-fixes": "2026-12-20",
+  "instagram-video-quality-explained": "2026-12-17"
+ },
+ "pageDates": {
+  "how-it-works": "2026-12-20",
+  "about": "2026-12-20",
+  "contact": "2026-12-20",
+  "privacy-policy": "2026-12-20",
+  "terms": "2026-12-20",
+  "dmca": "2026-12-20"
+ },
+ "images": {
+  "guides": {
+   "how-to-download-instagram-reels-on-iphone": "guide-reels-iphone.webp",
+   "how-to-save-instagram-photos-full-size": "guide-photos-full-size.webp",
+   "how-to-view-instagram-stories-without-account": "guide-stories-no-account.webp",
+   "instagram-video-quality-explained": "guide-video-quality.webp",
+   "how-to-download-instagram-carousel-posts": "guide-carousel-posts.webp",
+   "how-to-save-instagram-reels-as-mp3": "guide-reels-mp3.webp",
+   "how-to-download-instagram-videos-without-watermark": "guide-no-watermark.webp",
+   "instagram-downloader-not-working-fixes": "guide-not-working-fixes.webp"
+  },
+  "posts": {
+   "instagram-reels-downloader-guide": "blog-reels-guide.webp",
+   "why-instagram-videos-lose-quality": "blog-video-quality.webp",
+   "save-every-slide-instagram-carousel": "blog-carousel-slides.webp"
+  },
+  "tools": {
+   "instagram-video-downloader": "tool-video.webp",
+   "instagram-reels-downloader": "tool-reels.webp",
+   "instagram-photo-downloader": "tool-photo.webp",
+   "instagram-carousel-downloader": "tool-carousel.webp",
+   "instagram-post-downloader": "tool-post.webp",
+   "instagram-story-downloader": "tool-story.webp",
+   "instagram-highlight-downloader": "tool-highlight.webp",
+   "instagram-story-viewer": "tool-story-viewer.webp",
+   "instagram-highlights-viewer": "tool-highlights-viewer.webp",
+   "instagram-profile-downloader": "tool-profile.webp",
+   "instagram-dp-downloader": "tool-dp.webp",
+   "instagram-audio-downloader": "tool-audio.webp",
+   "instagram-thumbnail-downloader": "tool-thumbnail.webp",
+   "instagram-hd-video-downloader": "tool-hd-video.webp",
+   "instagram-igtv-downloader": "tool-igtv.webp",
+   "instagram-live-video-downloader": "tool-live-video.webp",
+   "instagram-batch-downloader": "tool-batch.webp",
+   "instagram-caption-extractor": "tool-caption-extractor.webp",
+   "anonymous-instagram-story-viewer": "tool-anonymous-viewer.webp",
+   "instagram-to-mp4": "tool-mp4.webp",
+   "instagram-profile-viewer": "tool-profile-viewer.webp",
+   "instagram-private-posts": "tool-private-posts.webp"
+  },
+  "extra": {
+   "quality-compare": "quality-compare.webp",
+   "carousel-slides": "carousel-slides.webp",
+   "iphone-files": "iphone-files.webp",
+   "steps": "steps-diagram.svg"
+  }
+ }
+}

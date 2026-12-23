@@ -1,0 +1,22 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+# Content-Security-Policy is set by worker.js, not here: the Worker
+# computes SHA-256 hashes of each page's inline scripts (theme,
+# DLG_I18N, GA loader) from the served bytes, so the policy can never
+# go stale when build.mjs strings change. A static CSP here would be
+# intersected with the Worker's and could break the tools.
+# X-Robots-Tag staging noindex is likewise Worker-owned (host-based).
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/api/*
+  Cache-Control: no-store
+
+/site.webmanifest
+  Content-Type: application/manifest+json; charset=utf-8
